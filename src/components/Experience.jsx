@@ -59,10 +59,8 @@ const experiences = [
     duration: "June 2025 – Aug 2025",
     type: "work",
     description: [
-      "Designed and deployed access-control frameworks that governed resource ownership, permissions, and authorization across more than ten services.",
-      "Built secure cross-service resource-sharing patterns using global-to-local identifier translation to improve utilization and reduce redundant allocations.",
-      "Hardened internal security flows by tightening service-to-service interactions and reducing unauthorized access paths in production systems.",
-      "Worked on scalable backend infrastructure that balanced security, reliability, and operational efficiency in distributed services."
+      "Worked on access-control frameworks that governed resource ownership, permissions, and authorization across services.",
+      "Created cross-service resource-sharing patterns using global-to-local identifier translation to improve utilization and reduce redundant allocations."
     ],
     skills: ["Backend Engineering", "Access Control", "Security", "Distributed Systems"]
   },
