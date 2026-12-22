@@ -4,7 +4,6 @@ import { Calendar, Briefcase, GraduationCap, ChevronDown, ChevronUp } from "luci
 import blab from "../assets/img/berkeley-lab.png";
 import split from "../assets/img/splitsecure_logo.jpeg";
 import berkeley from "../assets/img/berkeley.svg";
-import cfg from "../assets/img/images.png";
 import bair from "../assets/img/BAIR.png";
 import bmob from "../assets/img/b-mobile.jpeg";
 import tesla from "../assets/img/tesla.png";
@@ -87,19 +86,6 @@ const experiences = [
       "Collaborated in the Laser Technology Group under Professor Vassilia Zorba on experimental research systems."
     ],
     skills: ["Research", "Laser Systems", "Data Analysis"]
-  },
-  {
-    logo: cfg,
-    role: "Software & Data Engineering Intern",
-    company: "Coforge",
-    duration: "May 2024 – July 2024",
-    type: "work",
-    description: [
-      "Used Pandas and Python to clean, transform, and analyze large datasets, extracting practical insights to support business decisions.",
-      "Partnered with the IT team to design and implement software solutions that improved operational reliability and streamlined internal workflows.",
-      "Contributed to data-driven problem solving by turning raw information into actionable recommendations for process and system improvements."
-    ],
-    skills: ["Python", "Pandas", "Data Engineering", "Software Development"]
   }
 ];
 
