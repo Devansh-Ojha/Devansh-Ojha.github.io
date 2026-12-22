@@ -7,25 +7,25 @@ const projectDetails = {
   proj0: {
     label: "Project 0",
     title: "Becoming Friends with Your Camera",
-    description: "First Project",
-    tech: ""
+    description: "Perspective, focal length, zoom, and center of projection exercises.",
+    tech: "Computer Vision, Camera Perspective"
   },
   proj1: {
     label: "Project 1",
-    title: "Project 1 Title",
+    title: "Images of the Russian Empire: Colorizing the Prokudin-Gorskii Photo Collection",
     description: "Single-scale alignment, image pyramids, and failure analysis.",
     tech: "Computer Vision, Multi-scale Processing"
   },
   proj2: {
     label: "Project 2",
-    title: "Project 2: Filters, Frequencies, and Blending",
-    description: "Filters and Edges, Unsharp Masking, Hybrid Images, and Multiresolution Blending.",
-    tech: "Computer Vision, Convolution, Frequency Domain, Image Blending"
+    title: "Fun with Filters and Frequencies",
+    description: "Filters and edges, unsharp masking, hybrid images, and multiresolution blending.",
+    tech: "Computer Vision, Convolution, Frequencies, Blending"
   },
   proj3: {
-    label: "Project 3",
+    label: "Project 3 · Parts A & B",
     title: "Fun with Flow Models",
-    description: ""
+    description: "Pretrained flow sampling, image editing, visual anagrams, and MNIST flow matching."
   },
   "proj4-part-a": {
     label: "Project 4 · Parts A & B",
@@ -252,7 +252,7 @@ const CVProjectDetail = () => {
 
         <header className="mb-12">
           <p className="text-sm font-semibold uppercase tracking-widest text-blue-600 mb-3">Project 0</p>
-          <h1 className="text-4xl sm:text-5xl font-bold text-slate-900 tracking-tight">Camera perspective</h1>
+          <h1 className="text-4xl sm:text-5xl font-bold text-slate-900 tracking-tight">Becoming Friends with Your Camera</h1>
           <p className="text-lg text-slate-600 leading-relaxed mt-5 max-w-3xl">
             An exploration of perspective, focal length, zoom, and the center of projection through three camera exercises.
           </p>
@@ -755,9 +755,9 @@ const CVProjectDetail = () => {
 
           <article className="max-w-5xl">
             <header className="mb-10 pb-6 border-b border-slate-200">
-              <p className="text-xs sm:text-sm font-medium uppercase tracking-[0.22em] text-blue-600 mb-4">01 / Project 1</p>
+              <p className="text-xs sm:text-sm font-medium uppercase tracking-[0.22em] text-blue-600 mb-4">Project 1</p>
               <h1 className="mt-2 text-[clamp(2.25rem,4vw,5rem)] font-light leading-[0.92] tracking-[-0.06em] text-slate-800">
-                Project 1: Images of the Russian Empire: Colorizing the Prokudin-Gorskii photo collection
+                Images of the Russian Empire: Colorizing the Prokudin-Gorskii Photo Collection
               </h1>
             </header>
 
@@ -953,9 +953,9 @@ const CVProjectDetail = () => {
 
           <article className="max-w-5xl">
             <header className="mb-10 pb-6 border-b border-slate-200">
-              <p className="text-xs sm:text-sm font-medium uppercase tracking-[0.22em] text-blue-600 mb-4">02 / Project 2</p>
+              <p className="text-xs sm:text-sm font-medium uppercase tracking-[0.22em] text-blue-600 mb-4">Project 2</p>
               <h1 className="mt-2 text-[clamp(2.25rem,4vw,4.5rem)] font-light leading-[1.0] tracking-[-0.05em] text-slate-800">
-                Project 2: Fun with Filters and Frequencies!
+                Fun with Filters and Frequencies
               </h1>
               <p className="mt-4 text-slate-600 font-light text-lg">
                 Exploring 2D convolutions, edge detection, unsharp masking, hybrid images, and multiresolution blending using Gaussian & Laplacian stacks.
@@ -1876,11 +1876,11 @@ bultinstuff = convolve2d(image, bFilter, mode='full')`}</code>
       "Reflection": <p>For Part A the image editing stuff was super cool, it was interesting to see my images become the randomest object and how different it showed various different images. I also noticed that CFG made the portraits cleaner, but they all started looking the same though. The hybrids and anagrams took the most trial and error. They only worked when the two prompts had  possibly similar shapes.</p>
     };
     const partBScreenshotImages = (folder, labels) => labels.map(([fileName, label]) => ({
-      src: `/proj3b/${folder}/${encodeURIComponent(fileName)}`,
+      src: `/cvproj/proj3-part-b/${folder}/${encodeURIComponent(fileName)}`,
       label
     }));
     const partBDiagram = (fileName, label) => ({
-      src: `/proj3b/diagrams/${fileName}`,
+      src: `/cvproj/proj3-part-b/diagrams/${fileName}`,
       label
     });
     const partBIntro = <p>In this part our goal is to train our model on the handwritten dataset from MNIST. Specifically we are training a flow matching model here. We are making a Unet, then adding time conditioning to Unet and then class conditioning to our Unet.</p>;
@@ -1916,7 +1916,7 @@ bultinstuff = convolve2d(image, bFilter, mode='full')`}</code>
         title: "1.2 Using the UNet to Train a Denoiser",
         caption: "Figure 1.2: Same digits with noise at sigma = 0.0, 0.2, 0.4, 0.5, 0.6, 0.8, 1.0 (one row per sigma)",
         images: ["0.0", "0.2", "0.4", "0.5", "0.6", "0.8", "1.0"].map((sigma) => ({
-          src: `/proj3b/part1_2/sigma-${sigma}.png`,
+          src: `/cvproj/proj3-part-b/part1_2/sigma-${sigma}.png`,
           label: `σ = ${sigma}`
         }))
       },
@@ -1972,7 +1972,7 @@ bultinstuff = convolve2d(image, bFilter, mode='full')`}</code>
         images: [
           partBDiagram("2_3.png", "Sampling algorithm"),
           ...["new1.png", "new2.png", "new3.png"].map((fileName, index) => ({
-            src: `/proj3b/2_2/2_3/${fileName}`,
+            src: `/cvproj/proj3-part-b/2_2/2_3/${fileName}`,
             label: [`Figure 2.3(a): Time-conditioned samples after epoch 1`, "Figure 2.3(b): After epoch 5", "Figure 2.3(c): After epoch 10"][index]
           }))
         ]
@@ -2015,7 +2015,7 @@ bultinstuff = convolve2d(image, bFilter, mode='full')`}</code>
           </Link>
           <article className="max-w-5xl">
             <header className="mb-10 pb-6 border-b border-slate-200">
-              <p className="text-xs sm:text-sm font-medium uppercase tracking-[0.22em] text-blue-600 mb-4">03 / Project 3</p>
+              <p className="text-xs sm:text-sm font-medium uppercase tracking-[0.22em] text-blue-600 mb-4">Project 3 · Parts A & B</p>
               <h1 className="mt-2 text-[clamp(2.25rem,4vw,4.5rem)] font-light leading-[1.0] tracking-[-0.05em] text-slate-800">Fun with Flow Models</h1>
             </header>
             <div className="space-y-10">
@@ -2038,10 +2038,10 @@ bultinstuff = convolve2d(image, bFilter, mode='full')`}</code>
                           <figure key={original} className="w-full max-w-5xl mx-auto bg-white p-4 rounded-lg border border-slate-300 text-center">
                             <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4">
                               <div className="min-w-0 rounded-md border border-slate-200 bg-slate-50 p-2">
-                                <img src={`/project3a/${original}`} alt={`Project 3A: ${label} original image`} className="block w-full max-h-[32rem] object-contain rounded" loading="lazy" />
+                                <img src={`/cvproj/proj3-part-a/${original}`} alt={`Project 3A: ${label} original image`} className="block w-full max-h-[32rem] object-contain rounded" loading="lazy" />
                               </div>
                               <div className="flex flex-col items-center gap-2 rounded-md border border-slate-200 bg-slate-50 p-2">
-                                <img src={`/project3a/${small}`} alt={`Project 3A: ${label} 64 by 64 image`} className="block w-16 h-16 object-contain border border-slate-300 rounded bg-white" loading="lazy" />
+                                <img src={`/cvproj/proj3-part-a/${small}`} alt={`Project 3A: ${label} 64 by 64 image`} className="block w-16 h-16 object-contain border border-slate-300 rounded bg-white" loading="lazy" />
                                 <span className="text-[10px] text-slate-500">64 × 64</span>
                               </div>
                             </div>
@@ -2049,7 +2049,7 @@ bultinstuff = convolve2d(image, bFilter, mode='full')`}</code>
                           </figure>
                         )) : images.map((fileName) => (
                           <figure key={fileName} className="w-full max-w-3xl mx-auto bg-white p-3 rounded-lg border border-slate-200 text-center">
-                            <img src={`/project3a/${encodeURIComponent(fileName)}`} alt={`Project 3A: ${partAImageLabels[fileName] || "additional image"}`} className="block w-full max-h-[32rem] object-contain rounded" loading="lazy" />
+                            <img src={`/cvproj/proj3-part-a/${encodeURIComponent(fileName)}`} alt={`Project 3A: ${partAImageLabels[fileName] || "additional image"}`} className="block w-full max-h-[32rem] object-contain rounded" loading="lazy" />
                             {partAImageLabels[fileName] && <figcaption className="mt-2 text-xs text-slate-500 italic">{partAImageLabels[fileName]}</figcaption>}
                           </figure>
                         ))}

@@ -1,7 +1,7 @@
 import { Folder, Github, Lock, ExternalLink } from "lucide-react";
 import { Link } from "react-router-dom";
 
-const ProjectCard = ({ title, description, github, tech, to, isNDA = false, ndaReason = "Can't share due to academic policy" }) => {
+const ProjectCard = ({ eyebrow = "Project", title, description, github, tech, to, isNDA = false, ndaReason = "Can't share due to academic policy" }) => {
   const CardContent = () => (
     <>
       <div>
@@ -36,7 +36,7 @@ const ProjectCard = ({ title, description, github, tech, to, isNDA = false, ndaR
           </div>
         </div>
 
-        <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-blue-600 mb-3">Project</p>
+        <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-blue-600 mb-3">{eyebrow}</p>
         <h3 className="text-[clamp(1.5rem,2vw,2.15rem)] font-light tracking-[-0.04em] leading-[1.05] text-slate-900 mb-3 group-hover:text-blue-600 transition-colors">
           {title}
         </h3>
