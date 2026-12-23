@@ -1,7 +1,7 @@
 import { Folder, Github, Lock, ExternalLink } from "lucide-react";
 import { Link } from "react-router-dom";
 
-const ProjectCard = ({ eyebrow = "Project", title, description, github, tech, to, isNDA = false, ndaReason = "Can't share due to academic policy" }) => {
+const ProjectCard = ({ eyebrow = "Project", title, description, github, tech, to, href, isNDA = false, ndaReason = "Can't share due to academic policy" }) => {
   const CardContent = () => (
     <>
       <div>
@@ -58,6 +58,10 @@ const ProjectCard = ({ eyebrow = "Project", title, description, github, tech, to
   );
 
   const className = "group relative flex flex-col justify-between h-full bg-white/80 backdrop-blur-sm border border-slate-200/60 rounded-xl p-6 shadow-sm hover:shadow-md hover:border-slate-300 hover:-translate-y-1 transition-all duration-300";
+
+  if (href) {
+    return <a href={href} className={className}><CardContent /></a>;
+  }
 
   if (to) {
     return <Link to={to} className={className}><CardContent /></Link>;

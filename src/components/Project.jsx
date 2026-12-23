@@ -54,10 +54,10 @@ const Project = () => {
       to: "/projects/securefile"
     },
     {
-      title: "Computer Vision Project",
+      title: "Computer Vision Projects",
       description: "A collection of computer vision projects exploring visual understanding, detection, and image-based learning.",
       tech: ["Computer Vision", "Python", "Deep Learning"],
-      to: "/cvproj"
+      href: "https://devansh-ojha.github.io/cvproj/"
     }
   ];
 

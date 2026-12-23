@@ -3,8 +3,6 @@ import Navbar from './components/Navbar.jsx';
 import About from './components/About';
 import { Analytics } from "@vercel/analytics/react";
 import { Route, Routes } from "react-router-dom";
-import CVProjects from "./pages/CVProjects";
-import CVProjectDetail from "./pages/CVProjectDetail";
 import ProjectDetail from "./pages/ProjectDetail";
 import ExperiencePage from "./pages/ExperiencePage";
 import ProjectsPage from "./pages/ProjectsPage";
@@ -35,8 +33,6 @@ function App() {
       <Route path="/projects/:projectId" element={<ProjectDetail />} />
       <Route path="/thoughts" element={<ThoughtsPage />} />
       <Route path="/contact" element={<ContactPage />} />
-      <Route path="/cvproj" element={<CVProjects />} />
-      <Route path="/cvproj/:projectId" element={<CVProjectDetail />} />
     </Routes>
   );
 }
